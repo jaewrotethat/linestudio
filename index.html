@@ -2,27 +2,87 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Line Studio: Learn Your Lines</title>
-<meta name="description" content="Line Studio is the scene partner that never gets tired: rehearse out loud, and it reads the other parts and listens for yours.">
+<meta name="description" content="No scene partner? No problem. Line Studio reads the other parts out loud so you can learn your lines anytime, then shows every word you missed.">
 <meta name="apple-itunes-app" content="app-id=6825521773">
+<meta name="theme-color" content="#121317">
+<meta property="og:title" content="Line Studio: Learn Your Lines">
+<meta property="og:description" content="No scene partner? No problem. Line Studio reads the other parts out loud so you can learn your lines anytime.">
+<meta property="og:image" content="https://jaewrotethat.github.io/linestudio/img/mascot-script.webp">
 <link rel="icon" href="icon.png">
+<link rel="preload" as="image" href="img/mascot-script.webp">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
 <main>
 <header class="site"><a href="./"><img src="icon.png" alt="">Line Studio</a></header>
-<h1>Learn your lines with a scene partner who never gets tired.</h1>
-<p class="lead">Import your script, pick your character, and rehearse out loud. Line Studio reads everyone else's lines and listens for yours.</p>
-<div class="card"><h2>Just say your line</h2><p>Line Studio hears you finish and moves on. No tapping.</p></div>
-<div class="card"><h2>See every word you miss</h2><p>Each line is checked word by word, so you know exactly what to fix.</p></div>
-<div class="card"><h2>Track your progress</h2><p>Scene scores, trouble lines and practice time show how close you are to off-book.</p></div>
-<p><a class="button" href="https://apps.apple.com/us/app/line-studio-learn-your-lines/id6825521773">Download on the App Store</a></p>
-<p class="muted">Free to download for iPhone. Try the first 8 lines of every scene, or unlock them all with Line Studio Pro.</p>
+
+<section class="hero">
+  <div class="spot" aria-hidden="true"></div>
+  <img class="hero-mascot" src="img/mascot-script.webp" width="425" height="600" alt="The Line Studio mascot holding a script">
+  <h1>No scene partner? <span>No problem.</span></h1>
+  <p class="lead">Line Studio reads the other parts out loud so you can learn your lines anytime.</p>
+  <div class="cta" id="hero-cta">
+    <a class="badge" href="https://apps.apple.com/us/app/line-studio-learn-your-lines/id6825521773"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="180" height="60" alt="Download on the App Store"></a>
+    <span class="note">Free on iPhone</span>
+  </div>
+</section>
+
+<section class="how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>
+      <figure class="phone"><img src="img/step-import.webp" width="600" height="1304" loading="lazy" alt="The Scripts screen with a Choose file button for PDF, Word, Final Draft or text"></figure>
+      <div><span class="num">1</span><h3>Add your script</h3><p>Import a PDF, Word or Final Draft file, or paste the text. Then pick your character.</p></div>
+    </li>
+    <li>
+      <figure class="phone"><img src="img/step-rehearse.webp" width="600" height="1304" loading="lazy" alt="Rehearsal screen listening for your line"></figure>
+      <div><span class="num">2</span><h3>Rehearse out loud</h3><p>Line Studio reads everyone else's lines, then listens for yours. Just say your line. No tapping.</p></div>
+    </li>
+    <li>
+      <figure class="phone"><img src="img/step-words.webp" width="600" height="1304" loading="lazy" alt="A line checked word by word, showing dropped and changed words"></figure>
+      <div><span class="num">3</span><h3>See every word you missed</h3><p>Each line is checked word by word, so you know exactly what to fix before the audition.</p></div>
+    </li>
+  </ol>
+</section>
+
+<section class="progress">
+  <figure class="phone"><img src="img/progress.webp" width="600" height="1304" loading="lazy" alt="A 75% scene score with nailed, close and missed lines"></figure>
+  <div>
+    <h2>Watch yourself get off book</h2>
+    <p>Scene scores, your weakest lines and practice time show how close you are, so you walk in ready.</p>
+  </div>
+</section>
+
+<section class="final">
+  <img class="final-mascot" src="img/mascot-waving.webp" width="425" height="600" loading="lazy" alt="The Line Studio mascot waving">
+  <h2>Your scene partner is ready when you are.</h2>
+  <a class="badge" href="https://apps.apple.com/us/app/line-studio-learn-your-lines/id6825521773"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="180" height="60" alt="Download on the App Store"></a>
+  <p class="muted">Try the first 8 lines of every scene free. Line Studio Pro unlocks everything.</p>
+</section>
+
 <footer>
 <nav aria-label="Line Studio pages"><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
 <p>© 2026 KRK Official LLC</p>
 </footer>
 </main>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <img src="icon.png" alt="" width="36" height="36">
+  <span><strong>Line Studio</strong><br>Learn your lines</span>
+  <a class="badge" tabindex="-1" href="https://apps.apple.com/us/app/line-studio-learn-your-lines/id6825521773"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="135" height="45" alt="Download on the App Store"></a>
+</div>
+<script>
+(function () {
+  var hero = document.getElementById('hero-cta'), bar = document.getElementById('sticky');
+  if (!('IntersectionObserver' in window) || !hero || !bar) return;
+  new IntersectionObserver(function (e) {
+    var show = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
+    bar.classList.toggle('show', show);
+    bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+  }).observe(hero);
+})();
+</script>
 </body>
 </html>
