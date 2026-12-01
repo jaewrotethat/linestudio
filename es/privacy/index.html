@@ -14,15 +14,17 @@
 <main>
 <header class="site"><a href="../../"><img src="../../icon.png" alt="">Line Studio</a></header>
 <h1>Política de privacidad de Line Studio</h1>
-<p class="muted">Última actualización: 29 de noviembre de 2026</p>
+<p class="muted">Última actualización: 30 de noviembre de 2026</p>
 <p>Esta es una traducción de la <a href="../../privacy/" hreflang="en">política en inglés</a>. En caso de discrepancia, prevalecerá la versión en inglés.</p>
 <p>Line Studio es una app para iPhone que ayuda a los actores a aprenderse su texto. La desarrolla KRK Official LLC ("nosotros"). Esta política explica, con palabras sencillas, qué pasa con tu información cuando la usas.</p>
 
 <h2>En resumen</h2>
 <ul>
 <li>No hay cuentas ni registro. Nunca te pedimos tu nombre, tu correo ni tu teléfono.</li>
-<li>Tus guiones, grabaciones, puntuaciones e historial de práctica se quedan en tu iPhone, con una copia en tu propio iCloud. Nosotros no podemos verlos.</li>
+<li>Tus guiones, grabaciones, puntuaciones e historial de práctica se quedan en tu iPhone, con una copia en tu propio iCloud. Nosotros no podemos verlos. La única excepción son las voces de ElevenLabs, opcionales en Line Studio Pro: si las activas, las líneas de los demás personajes se envían para crear el audio (ver abajo).</li>
 <li>Todo lo que Line Studio oye mientras ensayas se procesa en tu iPhone. Nada de lo que dices se envía a ningún sitio.</li>
+<li>Los videos de self-tape se graban y se guardan en tu iPhone. No se nos envían ni se copian a iCloud. Solo salen de tu iPhone si tú los exportas o los compartes.</li>
+<li>Con las voces de ElevenLabs (solo Pro, la prueba gratuita y el Pase de audición de 7 días, y solo si aceptas en la app), las líneas que dice el lector se envían a través de nuestro servidor a ElevenLabs, que las convierte en audio. Solo guardamos conteos, nunca el texto ni el audio. Puedes desactivarlo en Cuenta.</li>
 <li>Para gestionar Line Studio Pro, la app usa RevenueCat. RevenueCat recibe un registro de tus compras, un ID anónimo y los datos técnicos básicos de cualquier conexión. Si permites el rastreo, también recibe los identificadores que necesita para avisar a Meta y a Google de las pruebas y suscripciones (ver abajo). Apple se encarga del pago.</li>
 <li>No hay anuncios dentro de la app. Para saber cuáles de nuestros anuncios traen gente a Line Studio, la app usa las herramientas de medición de Meta y de Google. Cuentan las instalaciones y las aperturas (la de Google también cuenta cuánto tiempo se usa la app y las compras de Pro), nunca lo que ensayas, y solo reciben el identificador de publicidad de tu iPhone si permites el rastreo. Nunca vendemos tu información.</li>
 </ul>
@@ -40,7 +42,7 @@
 <p>Como los datos de tus otras apps, se incluyen en las copias de seguridad de tu iPhone. Las descargas opcionales se guardan en un lugar que las copias de seguridad no incluyen, porque se pueden volver a descargar.</p>
 
 <h2>iCloud</h2>
-<p>Line Studio también guarda una copia de esa misma información en la carpeta privada de la app en <strong>tu propio iCloud</strong>. Así vuelve si reinstalas la app o cambias de iPhone, y aparece en un iPad con el mismo Apple ID. Apple guarda esta copia en tu Apple ID, y la cubre su política de privacidad. No se nos envía, y no podemos verla.</p>
+<p>Line Studio también guarda una copia de esa misma información en la carpeta privada de la app en <strong>tu propio iCloud</strong>. Así vuelve si reinstalas la app o cambias de iPhone, y aparece en un iPad con el mismo Apple ID. Apple guarda esta copia en tu Apple ID, y la cubre su política de privacidad. No se nos envía, y no podemos verla. Los videos de self-tape son la excepción: se quedan en tu iPhone y no se copian a iCloud (ver "Self-tape" más abajo).</p>
 <p>Algunos ajustes son de un solo dispositivo, como si está activada la opción del control remoto Bluetooth y los botones de volumen. No se toman de iCloud, así que cada dispositivo conserva los suyos.</p>
 <p>La app también crea un número al azar para cada uno de tus dispositivos. Solo se usa para separar el tiempo de práctica de cada dispositivo. Se guarda en el dispositivo y aparece en el historial de práctica copiado a tu iCloud.</p>
 <p>Puedes desactivar el guardado en iCloud cuando quieras: Configuración (Ajustes en España) → tu nombre → iCloud, busca Line Studio y desactívalo. La app sigue funcionando, con tu información solo en el iPhone.</p>
@@ -48,6 +50,21 @@
 <h2>El micrófono y el reconocimiento de voz</h2>
 <p>Cuando ensayas, Line Studio escucha tus líneas para saber cuándo has terminado y para puntuarlas. Usa el reconocimiento de voz de Apple <strong>solo en tu iPhone</strong>, en inglés o en español según la escena. La app no usa el reconocimiento en línea de Apple, así que tu voz nunca se envía a Apple ni a nadie más.</p>
 <p>Las líneas que eliges grabar se guardan como se explica arriba. Puedes desactivar la escucha en la app (Cuenta → Escuchar mis líneas), o quitar los permisos del micrófono y del reconocimiento de voz en Configuración, cuando quieras.</p>
+
+<h2>Voces de ElevenLabs</h2>
+<p>Line Studio Pro, la prueba gratuita y el Pase de audición de 7 días pueden leer las líneas de los demás personajes con voces más naturales de ElevenLabs. Es opcional. La app te pide que aceptes antes de usarlas por primera vez, y hasta que aceptes, nada de lo que se explica en esta sección ocurre.</p>
+<p><strong>Qué se envía.</strong> Cuando pides estas voces en una escena, la app envía las líneas de los demás personajes (no las tuyas) y la voz que elegiste al servidor propio de Line Studio, alojado en Vercel (Vercel Inc.). Nuestro servidor se las pasa a ElevenLabs (ElevenLabs, Inc.), que crea el audio y lo devuelve. La app también envía el ID anónimo que RevenueCat usa para tu copia de la app (ver "Line Studio Pro (suscripciones)" más abajo), para que nuestro servidor pueda comprobar que tienes Pro, la prueba gratuita o un pase y llevar la cuenta de lo que has usado. Como cualquier servidor, Vercel y ElevenLabs pueden ver tu dirección de internet.</p>
+<p><strong>Qué guardamos.</strong> Nuestro servidor guarda solo conteos bajo ese ID anónimo: cuántas escenas has usado (este mes en Pro, o en tu prueba o tu pase) y cuántos caracteres de líneas se han creado. Nunca guarda el texto de tus guiones ni el audio. El audio se guarda en tu iPhone, en el mismo lugar que el resto de tus escenas. ElevenLabs trata lo que recibe según su propia política de privacidad (<a href="https://elevenlabs.io/privacy-policy">https://elevenlabs.io/privacy-policy</a>), y Vercel según la suya (<a href="https://vercel.com/legal/privacy-policy">https://vercel.com/legal/privacy-policy</a>).</p>
+<p><strong>Límites.</strong> Pro tiene 10 escenas al mes (se reinician cada mes), la prueba gratuita tiene 1 escena durante toda la prueba y el Pase de audición de 7 días tiene 3 escenas durante sus 7 días. Cada escena puede tener hasta 5.000 caracteres de líneas generadas al mes (unas 6 a 8 páginas de guion). Al pasar un límite, las líneas se leen con las voces de tu iPhone, que nunca salen de tu iPhone.</p>
+<p><strong>Cómo desactivarlas.</strong> Abre Cuenta y desactiva las voces de ElevenLabs. Entonces las líneas se leen con las voces de tu iPhone y no se envía nada. Las voces que ya se crearon se quedan en tu iPhone hasta que borres la escena o la app.</p>
+
+<h2>Self-tape</h2>
+<p>El self-tape te permite grabar una audición en Line Studio mientras el lector lee los demás papeles. Forma parte de Line Studio Pro, la prueba gratuita y el Pase de audición de 7 días.</p>
+<p><strong>Cámara y micrófono.</strong> Line Studio usa la cámara y el micrófono solo mientras estás en la pantalla de self-tape para grabar una toma o un slate (y la cámara para mostrarte la vista previa antes de empezar). Nunca graba en segundo plano. El lector suena en voz alta, así que se graba junto contigo.</p>
+<p><strong>Dónde se quedan los videos.</strong> Tus tomas y slates se guardan solo en tu iPhone. No se envían a nosotros, ni a RevenueCat, ni a ElevenLabs, ni a nadie más, y no se copian a tu iCloud. Se incluyen en las copias de seguridad de tu iPhone, como los demás datos de la app. Un video solo sale de tu iPhone si eliges Guardar en Fotos o Compartir y lo envías tú a algún sitio. Lo que haga con un video que envíes un sitio de casting u otra app depende de ese servicio.</p>
+<p><strong>Fotos.</strong> Line Studio te pide permiso para añadir a tus Fotos solo para poder guardar una toma cuando se lo pides. No lee tu fototeca.</p>
+<p><strong>Borrarlos.</strong> Borra una toma en la app, borra la escena (lo que borra sus tomas) o borra Line Studio, y los videos desaparecen de tu iPhone. Las copias que exportaste las borras tú en Fotos o en el sitio al que las enviaste.</p>
+<p>Puedes quitar el permiso de la cámara, del micrófono o de Fotos en Configuración (Ajustes en España) cuando quieras. Entonces el self-tape no puede grabar ni guardar, y el resto de la app sigue funcionando.</p>
 
 <h2>Las descargas opcionales</h2>
 <p>Puntuación mejorada y Puntuación en español son archivos grandes que la app descarga cuando lo pides, desde Hugging Face (huggingface.co). Las descargas no llevan nada tuyo. Como al visitar cualquier sitio web, ese servicio puede ver tu dirección de internet mientras se descarga un archivo.</p>
@@ -98,8 +115,8 @@
 <h2>Lo que no hacemos</h2>
 <ul>
 <li>No hay anuncios en la app. Las únicas herramientas que miden la app son la medición de nuestros anuncios de Meta y de Google, explicada arriba: nunca ven lo que ensayas, y solo reciben tu identificador de publicidad si lo permites.</li>
-<li>No vendemos ni alquilamos tu información, y nunca compartimos tus guiones, grabaciones, puntuaciones ni práctica.</li>
-<li>No tenemos servidores propios con tu información.</li>
+<li>No vendemos ni alquilamos tu información, y nunca compartimos tus grabaciones, videos de self-tape, puntuaciones ni práctica. Tampoco compartimos tus guiones, salvo que, si activas las voces de ElevenLabs, las líneas de los demás personajes se envían para crear el audio, como se explica arriba.</li>
+<li>No tenemos servidores propios con tu información. El único servidor que operamos, para las voces de ElevenLabs, guarda solo conteos bajo un ID anónimo, nunca tus guiones ni el audio.</li>
 </ul>
 
 <h2>Este sitio web</h2>
